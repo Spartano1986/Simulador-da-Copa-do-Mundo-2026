@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simulador interativo da Fase de Grupos da Copa do Mundo FIFA 2026. Simule os 72 jogos, acompanhe classificações em tempo real e descubra probabilidades de classificação com Monte Carlo.">
+    <meta name="theme-color" content="#0a0e1a">
+    <title>Simulador Copa do Mundo FIFA 2026 — Fase de Grupos</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚽</text></svg>">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header Principal -->
+        <header class="header" id="header">
+            <div class="header__conteudo">
+                <h1 class="header__titulo">⚽ Copa do Mundo FIFA 2026</h1>
+                <p class="header__subtitulo">
+                    Simulador Interativo da Fase de Grupos
+                    <span class="header__paises">🇲🇽 México • 🇨🇦 Canadá • 🇺🇸 Estados Unidos</span>
+                </p>
+                <p class="header__info">48 Seleções • 12 Grupos • 72 Partidas</p>
+            </div>
+        </header>
+
+        <!-- Controles Globais -->
+        <nav class="controles-globais" id="controles-globais" aria-label="Controles de simulação">
+            <button class="botao botao--primario" id="botao-simular-tudo" aria-label="Simular todas as partidas da Copa">
+                ⚡ Simular Tudo
+            </button>
+            <button class="botao botao--secundario" id="botao-resetar-tudo" aria-label="Resetar todos os resultados">
+                🔄 Resetar Tudo
+            </button>
+        </nav>
+
+        <!-- Navegação por Abas (Tabs) -->
+        <div class="abas-navegacao" id="abas-navegacao">
+            <button class="aba-botao active" data-tab="tab-grupos" id="aba-grupos-btn">
+                📅 Fase de Grupos
+            </button>
+            <button class="aba-botao" data-tab="tab-matamata" id="aba-matamata-btn">
+                🏆 Fase Eliminatória (Mata-Mata)
+            </button>
+            <button class="aba-botao" data-tab="tab-classificacao" id="aba-classificacao-btn">
+                🥇 Pódio & Classificação Geral
+            </button>
+        </div>
+
+        <!-- Conteúdos das Abas -->
+        <div class="aba-conteudo active" id="tab-grupos">
+            <!-- Grid de 12 Grupos -->
+            <main class="grupos-grid" id="grupos-grid" aria-label="Grupos da fase de grupos">
+                <!-- Os 12 cards de grupo são gerados dinamicamente pelo JavaScript -->
+            </main>
+
+            <!-- Painel de Terceiros Colocados -->
+            <section class="terceiros-painel" id="terceiros-colocados" aria-label="Classificação dos terceiros colocados">
+                <h2 class="terceiros-painel__titulo">🏆 Repescagem dos 3ºs Colocados</h2>
+                <p class="terceiros-painel__vazio">Simule os jogos para ver a classificação dos terceiros colocados</p>
+            </section>
+        </div>
+
+        <div class="aba-conteudo" id="tab-matamata">
+            <!-- Chaves do Mata-Mata -->
+            <section class="matamata-painel" id="matamata-container" aria-label="Chaveamento do mata-mata">
+                <!-- Chaves do mata-mata serão renderizadas aqui -->
+            </section>
+        </div>
+
+        <div class="aba-conteudo" id="tab-classificacao">
+            <!-- Pódio Visual 3D -->
+            <section class="podio-painel" id="podio-container" aria-label="Pódio do torneio">
+                <!-- O pódio 3D dos três primeiros colocados -->
+            </section>
+
+            <!-- Tabela de Classificação Geral -->
+            <section class="geral-painel" id="geral-container" aria-label="Classificação geral de 1 a 48">
+                <!-- Tabela unificada das 48 equipes -->
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer" id="footer">
+            <p class="footer__texto">
+                Simulador baseado em modelagem probabilística de Poisson bivariada com correção de Dixon-Coles
+            </p>
+            <p class="footer__creditos">
+                Copa do Mundo FIFA 2026™ — Dados oficiais FIFA
+                <br>
+                <small>Os resultados simulados são gerados por algoritmo estocástico e não representam previsões reais.</small>
+            </p>
+        </footer>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

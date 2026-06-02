@@ -1,0 +1,27 @@
+# Dependências do Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos de Sistema e IDEs
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Arquivos temporários e de build do projeto
+spec_output.txt
+stitch_interactive_world_cup_standings.zip
+stitch_interactive_world_cup_standings/
+*.pdf
+scratch/
+
+# Logs e Cache
+*.log
+.npm
+.eslintcache
